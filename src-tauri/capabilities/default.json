@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/capabilities.json",
+  "identifier": "default",
+  "description": "Default window permissions (core + system dialogs).",
+  "windows": ["*"],
+  "permissions": ["core:default", "dialog:allow-open"]
+}
